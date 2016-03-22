@@ -16,5 +16,20 @@ add a family id column to this file when running plink)
 
   - Present results
 
-pilot project 2
+Pilot Project 2
 ---
+- find and download HapMap2 genotype data for CEU, YRI, and ASN (CHB and JPT) populations in plink format (use the one with all populations combined)
+
+- use GCTA to calculate eigenvectors y eigenvalues of the hapmap genotype data
+
+- plot the first few eigenvectors against each other
+
+- create a “phenotype” that is 1 if the individual belongs to CEU and  for the other populations
+
+- run GWAS using plink for this phenotype
+
+- run GWAS again using the first 2 eigenvectors obtained with GCTA
+
+- write a short report
+
+- present
